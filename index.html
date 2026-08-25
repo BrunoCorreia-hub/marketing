@@ -1,703 +1,702 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aurea Studio — Marketing Digital & Design Criativo</title>
-    <meta name="description"
-        content="Agência de marketing digital e design: videomaker, social media, design gráfico, identidade visual, convites personalizados e muito mais.">
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AURUM Studio Criativo — convites personalizados, portfólios, flyers, vídeo, social media, design gráfico e estratégia para destacar a sua marca.">
+  <meta name="theme-color" content="#22140C">
+  <title>AURUM — Marketing Digital, Design e Criação</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- ==================== HEADER ==================== -->
-    <header class="header" id="header">
-        <div class="container header-inner">
-            <a href="#inicio" class="logo" aria-label="Aurea Studio - Início">
-                <span class="logo-mark"><i class="fa-solid fa-crown"></i></span>
-                <span class="logo-text">Aurea Studio<span>Marketing & Design</span></span>
-            </a>
+  <!-- ============ TICKER TOPO ============ -->
+  <div class="topbar" aria-hidden="true">
+    <div class="marquee">
+      <span>Convites Personalizados <i class="fa-solid fa-diamond"></i> Portfólios <i class="fa-solid fa-diamond"></i> Flyers <i class="fa-solid fa-diamond"></i> Video Maker <i class="fa-solid fa-diamond"></i> Social Media <i class="fa-solid fa-diamond"></i> Design Gráfico <i class="fa-solid fa-diamond"></i> Identidade Visual <i class="fa-solid fa-diamond"></i> Estratégia <i class="fa-solid fa-diamond"></i>&nbsp;</span>
+      <span>Convites Personalizados <i class="fa-solid fa-diamond"></i> Portfólios <i class="fa-solid fa-diamond"></i> Flyers <i class="fa-solid fa-diamond"></i> Video Maker <i class="fa-solid fa-diamond"></i> Social Media <i class="fa-solid fa-diamond"></i> Design Gráfico <i class="fa-solid fa-diamond"></i> Identidade Visual <i class="fa-solid fa-diamond"></i> Estratégia <i class="fa-solid fa-diamond"></i>&nbsp;</span>
+    </div>
+  </div>
 
-            <nav class="nav" id="nav">
-                <a href="#inicio" class="nav-link active">Início</a>
-                <a href="#sobre" class="nav-link">Sobre</a>
-                <a href="#servicos" class="nav-link">Serviços</a>
-                <a href="#portfolio" class="nav-link">Portfólio</a>
-                <a href="#faq" class="nav-link">FAQ</a>
-                <a href="#contato" class="nav-link">Contato</a>
-            </nav>
-            <div class="nav-overlay" id="navOverlay"></div>
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="AURUM Studio Criativo">
+        <span class="logo__mark">A</span>
+        <span>
+          <span class="logo__name">AURUM</span>
+          <span class="logo__tag">Studio Criativo</span>
+        </span>
+      </a>
 
-            <a href="#" class="btn btn-gold header-cta js-whats" data-msg="Olá! Gostaria de solicitar um orçamento.">
-                Solicitar Orçamento <i class="fa-brands fa-whatsapp"></i>
-            </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#inicio" class="is-active">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
 
-            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </header>
+      <div class="header__actions">
+        <a href="#" class="btn btn--gold" data-wa>Solicitar Orçamento</a>
+        <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuMobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- ==================== HERO ==================== -->
+  <!-- ============ MENU MOBILE ============ -->
+  <div class="mobile-menu" id="menuMobile">
+    <a href="#inicio" class="m-link">Início <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="#servicos" class="m-link">Serviços <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="#portfolio" class="m-link">Portfólio <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="#sobre" class="m-link">Sobre <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="#contato" class="m-link">Contato <i class="fa-solid fa-arrow-right"></i></a>
+    <div class="mobile-menu__cta">
+      <a href="#" class="btn btn--gold btn--block btn--lg" data-wa>
+        <i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento
+      </a>
+    </div>
+    <div class="mobile-menu__social">
+      <a href="#" data-wa aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://instagram.com/aurum.studio" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:contato@aurumstudio.com.br" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
     <section class="hero" id="inicio">
-        <!-- Elementos decorativos flutuantes -->
-        <div class="float-el fe-1">
-            <div class="float-icon"><i class="fa-solid fa-video"></i></div>
-        </div>
-        <div class="float-el fe-2">
-            <div class="float-icon"><i class="fa-solid fa-pen-nib"></i></div>
-        </div>
-        <div class="float-el fe-3">
-            <div class="float-icon"><i class="fa-solid fa-bullhorn"></i></div>
+      <div class="hero__bg">
+        <div class="hero__grid"></div>
+        <span class="orb orb--1"></span>
+        <span class="orb orb--2"></span>
+        <span class="orb orb--3"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__eyebrow">
+            <span class="dot"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+            Criatividade • Design • Estratégia
+          </span>
+
+          <h1 class="hero__title">
+            <span class="line"><span>Transformamos</span></span>
+            <span class="line"><span>ideias em</span></span>
+            <span class="line"><span><em>experiências visuais.</em></span></span>
+          </h1>
+
+          <p class="hero__lead">
+            Criamos designs, conteúdos e estratégias para destacar sua marca,
+            seu negócio ou seu projeto.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#" class="btn btn--gold btn--lg" data-wa>
+              Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#portfolio" class="btn btn--outline-light btn--lg">
+              Ver Portfólio <i class="fa-solid fa-images"></i>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div>
+              <div class="stat__num"><span data-count="180" data-suffix="+">0</span></div>
+              <div class="stat__label">Projetos entregues</div>
+            </div>
+            <div>
+              <div class="stat__num"><span data-count="8" data-suffix="">0</span></div>
+              <div class="stat__label">Especialidades</div>
+            </div>
+            <div>
+              <div class="stat__num"><span data-count="98" data-suffix="%">0</span></div>
+              <div class="stat__label">Clientes satisfeitos</div>
+            </div>
+          </div>
         </div>
 
-        <div class="container">
-            <div class="hero-content">
-                <span class="hero-badge hero-anim ha-1"><i class="fa-solid fa-star"></i> Marketing Digital & Design
-                    Premium</span>
-                <h1 class="hero-anim ha-2">Transformamos ideias em conteúdo que <em>gera impacto.</em></h1>
-                <p class="hero-anim ha-3">
-                    Somos uma solução completa para empresas, profissionais e marcas que desejam elevar sua
-                    presença visual e digital. Vídeos, social media, design gráfico, identidade visual e muito
-                    mais — tudo com padrão premium e atendimento personalizado.
-                </p>
-                <div class="hero-btns hero-anim ha-4">
-                    <a href="#servicos" class="btn btn-gold">Conheça nossos serviços <i
-                            class="fa-solid fa-arrow-down"></i></a>
-                    <a href="#" class="btn btn-outline js-whats" data-msg="Olá! Gostaria de solicitar um orçamento.">
-                        <i class="fa-brands fa-whatsapp"></i> Solicitar orçamento
-                    </a>
-                </div>
-                <div class="hero-stats hero-anim ha-5">
-                    <div class="hero-stat"><strong>+250</strong><span>Projetos entregues</span></div>
-                    <div class="hero-stat"><strong>+120</strong><span>Clientes atendidos</span></div>
-                    <div class="hero-stat"><strong>5.0 ★</strong><span>Avaliação média</span></div>
-                </div>
+        <div class="hero__collage">
+          <figure class="collage-card collage-card--main">
+            <img src="https://images.pexels.com/photos/37460539/pexels-photo-37460539.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1100&w=820" alt="Convite premium criado pelo estúdio">
+          </figure>
+          <figure class="collage-card collage-card--side">
+            <img src="https://images.pexels.com/photos/5706032/pexels-photo-5706032.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=520&w=640" alt="Mockup de material gráfico">
+          </figure>
+          <figure class="collage-card collage-card--bottom">
+            <img src="https://images.pexels.com/photos/33899322/pexels-photo-33899322.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=420&w=620" alt="Produção e edição de vídeo">
+          </figure>
+          <div class="hero__badge">
+            <i class="fa-solid fa-crown"></i>
+            <div>
+              <strong>Acabamento premium</strong>
+              <small>Design sob medida</small>
             </div>
+          </div>
         </div>
+      </div>
+
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="marquee">
+          <span>Convites <i class="fa-solid fa-diamond"></i> Portfólios <i class="fa-solid fa-diamond"></i> Flyers <i class="fa-solid fa-diamond"></i> Video Maker <i class="fa-solid fa-diamond"></i> Social Media <i class="fa-solid fa-diamond"></i> Design Gráfico <i class="fa-solid fa-diamond"></i> Identidade Visual <i class="fa-solid fa-diamond"></i>&nbsp;</span>
+          <span>Convites <i class="fa-solid fa-diamond"></i> Portfólios <i class="fa-solid fa-diamond"></i> Flyers <i class="fa-solid fa-diamond"></i> Video Maker <i class="fa-solid fa-diamond"></i> Social Media <i class="fa-solid fa-diamond"></i> Design Gráfico <i class="fa-solid fa-diamond"></i> Identidade Visual <i class="fa-solid fa-diamond"></i>&nbsp;</span>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== SOBRE ==================== -->
-    <section class="section about" id="sobre">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-media reveal-left">
-                    <div class="frame">
-                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1000&auto=format&fit=crop"
-                            alt="Equipe criativa em reunião de planejamento">
-                    </div>
-                    <div class="about-exp">
-                        <strong>7+</strong>
-                        <span>Anos de<br>experiência</span>
-                    </div>
-                </div>
-
-                <div class="about-text reveal-right">
-                    <span class="section-tag">Sobre Nós</span>
-                    <h2 class="section-title">Criatividade, estratégia e <em>excelência</em> em cada projeto.</h2>
-                    <p>
-                        A <strong>Aurea Studio</strong> nasceu da paixão por transformar marcas através da comunicação
-                        visual. Unimos estratégia, design e produção audiovisual para entregar materiais que não apenas
-                        impressionam — mas geram resultados reais.
-                    </p>
-                    <p>
-                        Nossa missão é <strong>elevar a presença digital</strong> de empresas e profissionais com
-                        soluções criativas, modernas e feitas sob medida. Cada projeto recebe atenção total aos
-                        detalhes, do primeiro contato à entrega final.
-                    </p>
-
-                    <div class="about-cards">
-                        <div class="about-card reveal d1">
-                            <i class="fa-solid fa-handshake"></i>
-                            <h4>Atendimento Personalizado</h4>
-                            <p>Cada projeto é desenvolvido de acordo com as necessidades do cliente.</p>
-                        </div>
-                        <div class="about-card reveal d2">
-                            <i class="fa-solid fa-lightbulb"></i>
-                            <h4>Criatividade</h4>
-                            <p>Soluções visuais modernas e pensadas para gerar impacto.</p>
-                        </div>
-                        <div class="about-card reveal d3">
-                            <i class="fa-solid fa-gem"></i>
-                            <h4>Qualidade Profissional</h4>
-                            <p>Produção de materiais com atenção total aos detalhes.</p>
-                        </div>
-                        <div class="about-card reveal d4">
-                            <i class="fa-solid fa-layer-group"></i>
-                            <h4>Soluções Completas</h4>
-                            <p>De redes sociais a vídeos, identidade visual e materiais personalizados.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section section--sand services" id="servicos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__text">
+            <span class="eyebrow">Serviços</span>
+            <h2 class="title">O que <em>criamos</em></h2>
+            <p class="lead">Soluções visuais completas — do convite ao posicionamento da sua marca.</p>
+          </div>
+          <div class="carousel__nav">
+            <button class="car-btn" data-car="prev" aria-label="Anterior"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="car-btn" data-car="next" aria-label="Próximo"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
         </div>
+      </div>
+
+      <div class="container">
+        <div class="carousel" id="carousel-servicos">
+          <div class="carousel__viewport">
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                  <span class="svc-card__num">01</span>
+                </div>
+                <h3>Convites</h3>
+                <p>Convites personalizados para eventos, aniversários, casamentos e empresas.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de um orçamento para convites personalizados.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-layer-group"></i></div>
+                  <span class="svc-card__num">02</span>
+                </div>
+                <h3>Portfólios</h3>
+                <p>Portfólios modernos para apresentar seus trabalhos, serviços e projetos.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de um orçamento para criação de portfólio.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-file-image"></i></div>
+                  <span class="svc-card__num">03</span>
+                </div>
+                <h3>Flyers</h3>
+                <p>Flyers digitais e materiais promocionais visualmente atrativos.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de um orçamento para criação de flyer.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-clapperboard"></i></div>
+                  <span class="svc-card__num">04</span>
+                </div>
+                <h3>Video Maker</h3>
+                <p>Criação e edição de vídeos para divulgação, redes sociais e campanhas.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de um orçamento para produção de vídeo.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-hashtag"></i></div>
+                  <span class="svc-card__num">05</span>
+                </div>
+                <h3>Social Media</h3>
+                <p>Conteúdos e artes que fortalecem a sua presença nas redes sociais.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de um orçamento para social media.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-pen-nib"></i></div>
+                  <span class="svc-card__num">06</span>
+                </div>
+                <h3>Design Gráfico</h3>
+                <p>Artes, materiais digitais e identidades visuais sob medida.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de um orçamento para design gráfico.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="carousel__slide">
+              <div class="svc-card">
+                <div class="svc-card__top">
+                  <div class="svc-card__icon"><i class="fa-solid fa-chess-knight"></i></div>
+                  <span class="svc-card__num">07</span>
+                </div>
+                <h3>Estratégia e Criação</h3>
+                <p>Planejamento visual e estratégico para comunicação e posicionamento.</p>
+                <a href="#" class="link-more" data-wa data-wa-msg="Olá! Gostaria de falar sobre estratégia e criação.">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+          </div>
+          <div class="carousel__progress"><span></span></div>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== SERVIÇOS ==================== -->
-    <section class="section services" id="servicos">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-tag">Nossos Serviços</span>
-                <h2 class="section-title">Soluções completas para <em>sua marca</em></h2>
-                <p class="section-sub">Do audiovisual ao design, oferecemos tudo o que sua empresa precisa para se
-                    destacar no digital.</p>
+    <!-- ============ PORTFÓLIO ============ -->
+    <section class="section section--dark portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__text">
+            <span class="eyebrow eyebrow--gold">Portfólio</span>
+            <h2 class="title">Projetos que <em>ganham vida</em></h2>
+            <p class="lead">Uma amostra do que criamos para marcas, profissionais e eventos.</p>
+          </div>
+          <div class="carousel__nav">
+            <button class="car-btn" data-car="prev" aria-label="Anterior"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="car-btn" data-car="next" aria-label="Próximo"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <div class="filters reveal">
+          <button class="chip is-active" data-filter="todos">Todos</button>
+          <button class="chip" data-filter="convites">Convites</button>
+          <button class="chip" data-filter="branding">Branding</button>
+          <button class="chip" data-filter="flyers">Flyers</button>
+          <button class="chip" data-filter="video">Vídeo</button>
+          <button class="chip" data-filter="social">Social</button>
+          <button class="chip" data-filter="portfolio">Portfólio</button>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="carousel" id="carousel-portfolio">
+          <div class="carousel__viewport">
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="convites" data-wa data-wa-msg="Olá! Vi o projeto 'Convite Aurora' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/29821864/pexels-photo-29821864.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Convite Aurora" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Convites</span>
+                <div class="work__body">
+                  <div><div class="work__title">Convite Aurora</div><div class="work__sub">Casamento</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
             </div>
 
-            <div class="services-grid">
-                <div class="service-card reveal d1">
-                    <div class="service-icon"><i class="fa-solid fa-video"></i></div>
-                    <h3>Videomaker</h3>
-                    <p>Produção e edição de vídeos profissionais para empresas, redes sociais, eventos e divulgação.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para o serviço de Videomaker.">Solicitar
-                        orçamento <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="branding" data-wa data-wa-msg="Olá! Vi a identidade 'Café Marrocos' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/4466420/pexels-photo-4466420.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Identidade visual Café Marrocos" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Branding</span>
+                <div class="work__body">
+                  <div><div class="work__title">Café Marrocos</div><div class="work__sub">Identidade Visual</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
                 </div>
-                <div class="service-card reveal d2">
-                    <div class="service-icon"><i class="fa-solid fa-hashtag"></i></div>
-                    <h3>Social Media</h3>
-                    <p>Estratégias, conteúdos e artes para fortalecer a presença da sua empresa nas redes sociais.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para Social Media.">Solicitar orçamento <i
-                            class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card reveal d3">
-                    <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
-                    <h3>Design Gráfico</h3>
-                    <p>Criação de artes profissionais para divulgação, marcas e materiais digitais de alto impacto.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para Design Gráfico.">Solicitar orçamento <i
-                            class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card reveal d4">
-                    <div class="service-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
-                    <h3>Convites Personalizados</h3>
-                    <p>Convites digitais modernos e personalizados para eventos e ocasiões especiais.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para criação de um Convite Personalizado.">Solicitar
-                        orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card reveal d1">
-                    <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
-                    <h3>Portfólios</h3>
-                    <p>Portfólios profissionais para apresentar serviços, trabalhos e projetos com elegância.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para criação de Portfólio.">Solicitar
-                        orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card reveal d2">
-                    <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
-                    <h3>Flyers e Banners</h3>
-                    <p>Materiais visuais para divulgação de produtos, serviços, promoções e eventos.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para Flyers e Banners.">Solicitar orçamento <i
-                            class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card reveal d3">
-                    <div class="service-icon"><i class="fa-solid fa-fingerprint"></i></div>
-                    <h3>Identidade Visual</h3>
-                    <p>Desenvolvimento de logos, cores, tipografia e elementos que representam sua marca.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para Identidade Visual.">Solicitar orçamento
-                        <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card reveal d4">
-                    <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-                    <h3>Outros Serviços</h3>
-                    <p>Projetos personalizados de marketing e comunicação visual conforme sua necessidade.</p>
-                    <a href="#" class="service-link js-whats"
-                        data-msg="Olá! Gostaria de solicitar um orçamento para um projeto personalizado.">Solicitar
-                        orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
+              </a>
             </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="video" data-wa data-wa-msg="Olá! Vi o vídeo 'Movimento Urbano' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/6844154/pexels-photo-6844154.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=900" alt="Vídeo Movimento Urbano" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Vídeo</span>
+                <div class="work__body">
+                  <div><div class="work__title">Movimento Urbano</div><div class="work__sub">Videomaker</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="social" data-wa data-wa-msg="Olá! Vi o feed 'Linha Dourada' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/8911655/pexels-photo-8911655.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Feed social Linha Dourada" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Social</span>
+                <div class="work__body">
+                  <div><div class="work__title">Linha Dourada</div><div class="work__sub">Social Media</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="portfolio" data-wa data-wa-msg="Olá! Vi o portfólio 'Studio Linha' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/5706026/pexels-photo-5706026.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=900" alt="Portfólio Studio Linha" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Portfólio</span>
+                <div class="work__body">
+                  <div><div class="work__title">Studio Linha</div><div class="work__sub">Portfólio Digital</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="flyers" data-wa data-wa-msg="Olá! Vi o flyer 'Noite Aurum' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/11417935/pexels-photo-11417935.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=900" alt="Flyer Noite Aurum" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Flyers</span>
+                <div class="work__body">
+                  <div><div class="work__title">Noite Aurum</div><div class="work__sub">Flyer de Evento</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="branding" data-wa data-wa-msg="Olá! Vi o projeto 'Gin Solar' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/35667410/pexels-photo-35667410.png?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Packaging Gin Solar" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Branding</span>
+                <div class="work__body">
+                  <div><div class="work__title">Gin Solar</div><div class="work__sub">Packaging</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="convites" data-wa data-wa-msg="Olá! Vi o convite 'Bodas de Ouro' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/29632052/pexels-photo-29632052.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Convite Bodas de Ouro" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Convites</span>
+                <div class="work__body">
+                  <div><div class="work__title">Bodas de Ouro</div><div class="work__sub">Convite Premium</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="video" data-wa data-wa-msg="Olá! Vi o vídeo 'Bastidores' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/11043434/pexels-photo-11043434.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=900" alt="Vídeo Bastidores" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Vídeo</span>
+                <div class="work__body">
+                  <div><div class="work__title">Bastidores</div><div class="work__sub">Making of</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="carousel__slide">
+              <a href="#" class="work" data-cat="branding" data-wa data-wa-msg="Olá! Vi o projeto 'Essência' no site e quero algo parecido.">
+                <img src="https://images.pexels.com/photos/7967626/pexels-photo-7967626.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Branding Essência" loading="lazy">
+                <span class="work__shade"></span>
+                <span class="work__tag">Branding</span>
+                <div class="work__body">
+                  <div><div class="work__title">Essência</div><div class="work__sub">Identidade Visual</div></div>
+                  <span class="work__go"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+              </a>
+            </div>
+
+          </div>
+          <div class="carousel__progress"><span></span></div>
         </div>
+      </div>
     </section>
 
-    <!-- ==================== PORTFÓLIO ==================== -->
-    <section class="section portfolio" id="portfolio">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-tag">Portfólio</span>
-                <h2 class="section-title">Trabalhos que <em>falam por si</em></h2>
-                <p class="section-sub">Conheça alguns dos projetos que desenvolvemos para nossos clientes.</p>
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media reveal-left">
+          <div class="about__frame"></div>
+          <figure class="about__img">
+            <img src="https://images.pexels.com/photos/7675029/pexels-photo-7675029.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1100&w=900" alt="Equipe criativa trabalhando em um projeto" loading="lazy">
+          </figure>
+          <div class="about__float">
+            <i class="fa-solid fa-award" style="font-size:1.6rem;color:var(--gold-600)"></i>
+            <div>
+              <strong><span data-count="180" data-suffix="+">0</span></strong>
+              <span>Projetos criados</span>
             </div>
-
-            <div class="filters reveal" id="filters">
-                <button class="filter-btn active" data-filter="all">Todos</button>
-                <button class="filter-btn" data-filter="videos">Vídeos</button>
-                <button class="filter-btn" data-filter="social">Social Media</button>
-                <button class="filter-btn" data-filter="design">Design</button>
-                <button class="filter-btn" data-filter="convites">Convites</button>
-                <button class="filter-btn" data-filter="flyers">Flyers</button>
-                <button class="filter-btn" data-filter="identidade">Identidade Visual</button>
-            </div>
-
-            <div class="portfolio-grid" id="portfolioGrid">
-                <div class="portfolio-item reveal d1" data-cat="videos">
-                    <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop"
-                        alt="Produção audiovisual com câmera profissional">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Vídeos</span>
-                        <h4>Vídeo Institucional — Café Serrano</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d2" data-cat="social">
-                    <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=800&auto=format&fit=crop"
-                        alt="Conteúdo para redes sociais no smartphone">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Social Media</span>
-                        <h4>Gestão de Conteúdo — Bella Moda</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d3" data-cat="design">
-                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop"
-                        alt="Mesa de trabalho de designer com projetos">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Design</span>
-                        <h4>Artes Digitais — Studio Fit</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d1" data-cat="convites">
-                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800&auto=format&fit=crop"
-                        alt="Convite elegante para casamento">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Convites</span>
-                        <h4>Convite Digital — Casamento L&M</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d2" data-cat="identidade">
-                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=800&auto=format&fit=crop"
-                        alt="Papelaria e identidade visual de marca">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Identidade Visual</span>
-                        <h4>Branding Completo — Aroma Doceria</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d3" data-cat="flyers">
-                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?q=80&w=800&auto=format&fit=crop"
-                        alt="Materiais gráficos impressos coloridos">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Flyers</span>
-                        <h4>Campanha Promocional — MegaStore</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d1" data-cat="videos">
-                    <img src="https://images.unsplash.com/photo-1601506521937-0121a7fc2a6b?q=80&w=800&auto=format&fit=crop"
-                        alt="Set de gravação com câmera de cinema">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Vídeos</span>
-                        <h4>Cobertura de Evento — Tech Summit</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d2" data-cat="social">
-                    <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?q=80&w=800&auto=format&fit=crop"
-                        alt="Planejamento de conteúdo digital no celular">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Social Media</span>
-                        <h4>Lançamento Digital — Dr. Almeida</h4>
-                    </div>
-                </div>
-                <div class="portfolio-item reveal d3" data-cat="design">
-                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop"
-                        alt="Composição gráfica abstrata e moderna">
-                    <span class="portfolio-view"><i class="fa-solid fa-eye"></i></span>
-                    <div class="portfolio-overlay">
-                        <span class="cat">Design</span>
-                        <h4>Key Visual — Festival Aurora</h4>
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
+
+        <div class="reveal-right">
+          <span class="eyebrow">Sobre nós</span>
+          <h2 class="title">Criatividade com <em>estratégia</em></h2>
+          <p class="lead">
+            Mais do que criar artes bonitas, buscamos desenvolver conteúdos que
+            comuniquem, chamem atenção e valorizem cada projeto.
+          </p>
+          <p class="lead">
+            Unimos design, direção de arte e pensamento estratégico para transformar
+            ideias em peças memoráveis.
+          </p>
+
+          <div class="pills">
+            <span class="pill"><i class="fa-solid fa-pen-nib"></i> Design</span>
+            <span class="pill"><i class="fa-solid fa-lightbulb"></i> Criatividade</span>
+            <span class="pill"><i class="fa-solid fa-compass"></i> Estratégia</span>
+          </div>
+
+          <a href="#" class="btn btn--brown btn--lg" data-wa>
+            Falar com o estúdio <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== PROCESSO ==================== -->
-    <section class="section process" id="processo">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-tag">Como Funciona</span>
-                <h2 class="section-title">Um processo <em>simples e transparente</em></h2>
-                <p class="section-sub">Do primeiro contato à entrega final, tudo pensado para sua comodidade.</p>
-            </div>
-
-            <div class="process-grid">
-                <div class="process-step reveal d1">
-                    <div class="step-num">01</div>
-                    <h4><i class="fa-brands fa-whatsapp"></i>Entre em contato</h4>
-                    <p>Você entra em contato pelo WhatsApp e explica sua necessidade.</p>
-                </div>
-                <div class="process-step reveal d2">
-                    <div class="step-num">02</div>
-                    <h4><i class="fa-solid fa-magnifying-glass-chart"></i>Entendemos seu projeto</h4>
-                    <p>Analisamos as necessidades e objetivos para propor a melhor solução.</p>
-                </div>
-                <div class="process-step reveal d3">
-                    <div class="step-num">03</div>
-                    <h4><i class="fa-solid fa-palette"></i>Desenvolvimento</h4>
-                    <p>Criamos o material de acordo com o serviço contratado, com todo cuidado.</p>
-                </div>
-                <div class="process-step reveal d4">
-                    <div class="step-num">04</div>
-                    <h4><i class="fa-solid fa-box-open"></i>Entrega</h4>
-                    <p>Após sua aprovação, realizamos a entrega do projeto final.</p>
-                </div>
-            </div>
+    <!-- ============ PROCESSO ============ -->
+    <section class="section process">
+      <div class="container">
+        <div class="section-head reveal" style="justify-content:center;text-align:center">
+          <div class="section-head__text" style="margin-inline:auto">
+            <span class="eyebrow eyebrow--gold" style="justify-content:center">Processo</span>
+            <h2 class="title">Como <em>criamos</em></h2>
+          </div>
         </div>
+
+        <div class="steps">
+          <article class="step reveal" data-delay="0">
+            <i class="fa-solid fa-lightbulb step__icon"></i>
+            <div class="step__num">01</div>
+            <h3>Ideia</h3>
+            <p>Entendemos o que você precisa.</p>
+          </article>
+
+          <article class="step reveal" data-delay="140">
+            <i class="fa-solid fa-wand-magic-sparkles step__icon"></i>
+            <div class="step__num">02</div>
+            <h3>Criação</h3>
+            <p>Transformamos a ideia em algo visual.</p>
+          </article>
+
+          <article class="step reveal" data-delay="280">
+            <i class="fa-solid fa-rocket step__icon"></i>
+            <div class="step__num">03</div>
+            <h3>Resultado</h3>
+            <p>Você recebe um projeto pronto para utilizar e divulgar.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== DEPOIMENTOS ==================== -->
-    <section class="section testimonials" id="depoimentos">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-tag">Depoimentos</span>
-                <h2 class="section-title">O que nossos <em>clientes dizem</em></h2>
-                <p class="section-sub">A satisfação de quem confia no nosso trabalho é o nosso maior orgulho.</p>
-            </div>
-
-            <div class="testi-grid">
-                <div class="testi-card reveal d1">
-                    <i class="fa-solid fa-quote-right testi-quote"></i>
-                    <div class="testi-stars">★★★★★</div>
-                    <p>"A identidade visual que criaram para minha doceria superou todas as expectativas. Profissionais
-                        atenciosos, criativos e muito rápidos. Recomendo de olhos fechados!"</p>
-                    <div class="testi-author">
-                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop"
-                            alt="Foto de Mariana Costa">
-                        <div>
-                            <strong>Mariana Costa</strong>
-                            <span>Identidade Visual</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testi-card reveal d2">
-                    <i class="fa-solid fa-quote-right testi-quote"></i>
-                    <div class="testi-stars">★★★★★</div>
-                    <p>"Contratei a produção de vídeos para minha empresa e o resultado foi incrível. Qualidade de
-                        cinema! O engajamento nas redes triplicou depois das publicações."</p>
-                    <div class="testi-author">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
-                            alt="Foto de Rafael Mendes">
-                        <div>
-                            <strong>Rafael Mendes</strong>
-                            <span>Videomaker</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testi-card reveal d3">
-                    <i class="fa-solid fa-quote-right testi-quote"></i>
-                    <div class="testi-stars">★★★★★</div>
-                    <p>"O convite digital do meu casamento ficou simplesmente perfeito. Elegante, moderno e do jeitinho
-                        que sonhei. Todos os convidados elogiaram muito!"</p>
-                    <div class="testi-author">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop"
-                            alt="Foto de Juliana Alves">
-                        <div>
-                            <strong>Juliana Alves</strong>
-                            <span>Convite Personalizado</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ GALERIA ============ -->
+    <section class="section section--dark gallery" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__text">
+            <span class="eyebrow eyebrow--gold">Galeria</span>
+            <h2 class="title">Galeria <em>criativa</em></h2>
+            <p class="lead">Artes, mockups, flyers e conteúdos que saíram do estúdio.</p>
+          </div>
+          <div class="carousel__nav">
+            <button class="car-btn" data-car="prev" aria-label="Anterior"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="car-btn" data-car="next" aria-label="Próximo"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
         </div>
+      </div>
+
+      <div class="container">
+        <div class="carousel" id="carousel-galeria">
+          <div class="carousel__viewport">
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-tall" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/4862921/pexels-photo-4862921.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Arte dourada" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-short" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/5485079/pexels-photo-5485079.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=700" alt="Mockup papelaria" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-tall" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/821652/pexels-photo-821652.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Ensaio fotográfico" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-short" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/11741328/pexels-photo-11741328.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=700" alt="Cartão em luz natural" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-tall" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/29632054/pexels-photo-29632054.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Convite luxo" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-short" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/6167808/pexels-photo-6167808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Paleta de cores" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-tall" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/9462403/pexels-photo-9462403.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Mockup de embalagem" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-short" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/4466116/pexels-photo-4466116.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=700" alt="Cartões e papelaria" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-tall" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/11149812/pexels-photo-11149812.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Mockup minimalista" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-short" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/2842457/pexels-photo-2842457.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=700" alt="Equipamento de produção" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-tall" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/8015801/pexels-photo-8015801.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=700" alt="Design de produto" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+            <div class="carousel__slide"><a href="#" class="gal-item h-short" data-wa data-wa-msg="Olá! Gostei dos trabalhos da galeria e quero um orçamento.">
+              <img src="https://images.pexels.com/photos/8546649/pexels-photo-8546649.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=700" alt="Esboços de criação" loading="lazy">
+              <span class="gal-item__veil"><i class="fa-solid fa-plus"></i></span></a></div>
+
+          </div>
+          <div class="carousel__progress"><span></span></div>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== FAQ ==================== -->
-    <section class="section faq" id="faq">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-tag">FAQ</span>
-                <h2 class="section-title">Perguntas <em>frequentes</em></h2>
-                <p class="section-sub">Tire suas dúvidas sobre nossos serviços e processo de trabalho.</p>
-            </div>
-
-            <div class="faq-wrap reveal">
-                <div class="faq-item">
-                    <button class="faq-q">Quais serviços vocês oferecem? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Oferecemos produção de vídeos (videomaker), social media, design gráfico, artes para redes
-                            sociais, convites digitais e personalizados, criação de portfólios, flyers, banners,
-                            identidade visual, edição de vídeos, criação de conteúdo para empresas e outros serviços de
-                            marketing e comunicação visual.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Como funciona o processo de contratação? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>É simples: você entra em contato pelo WhatsApp explicando sua necessidade, nós analisamos seu
-                            projeto e enviamos um orçamento personalizado. Após a aprovação, iniciamos o desenvolvimento
-                            e entregamos o material final após sua validação.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Qual é o prazo de entrega? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>O prazo varia conforme o tipo e a complexidade do projeto. Artes simples podem ser entregues
-                            em 1 a 3 dias úteis, enquanto projetos maiores, como identidade visual completa ou produção
-                            de vídeos, podem levar de 7 a 15 dias úteis. O prazo exato é sempre informado no orçamento.
-                        </p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Vocês fazem artes para redes sociais? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Sim! Criamos posts, stories, capas de destaque, carrosséis e todo tipo de arte para
-                            Instagram, Facebook, TikTok e outras plataformas, sempre alinhadas à identidade da sua
-                            marca.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Posso solicitar um projeto personalizado? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Com certeza! Adoramos desafios. Se você tem uma necessidade específica que não está listada
-                            em nossos serviços, entre em contato e criaremos uma solução sob medida para você.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Como solicito um orçamento? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Basta clicar em qualquer botão "Solicitar Orçamento" da página ou no botão flutuante do
-                            WhatsApp. Você será direcionado para uma conversa conosco, onde entenderemos sua necessidade
-                            e enviaremos uma proposta personalizada, sem compromisso.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Quais formas de pagamento são aceitas? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Aceitamos Pix, transferência bancária e cartões de crédito. Para projetos maiores, oferecemos
-                            condições de parcelamento. Os detalhes são combinados no momento do orçamento.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Posso contratar apenas um serviço específico? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Sim! Você pode contratar serviços avulsos, como uma única arte, um convite ou um vídeo, ou
-                            optar por pacotes completos com condições especiais. Tudo é flexível e adaptado à sua
-                            necessidade.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-q">Vocês atendem clientes de outras cidades? <span class="faq-icon"><i
-                                class="fa-solid fa-plus"></i></span></button>
-                    <div class="faq-a">
-                        <p>Sim! A maioria dos nossos serviços é 100% digital, o que nos permite atender clientes de todo
-                            o Brasil. Todo o processo — briefing, aprovações e entrega — pode ser feito de forma remota
-                            pelo WhatsApp e e-mail.</p>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta__box reveal-zoom">
+          <span class="cta__ring cta__ring--1"></span>
+          <span class="cta__ring cta__ring--2"></span>
+          <div class="cta__inner">
+            <span class="eyebrow eyebrow--gold" style="justify-content:center">Vamos começar</span>
+            <h2 class="title">Vamos criar algo <em>incrível?</em></h2>
+            <p class="lead">Conte sua ideia para nós e transforme seu projeto em algo visualmente marcante.</p>
+            <a href="#" class="btn btn--gold btn--lg" data-wa>
+              <i class="fa-brands fa-whatsapp"></i> Falar pelo WhatsApp
+            </a>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- ==================== CTA ==================== -->
-    <section class="cta" id="orcamento">
-        <div class="container">
-            <div class="cta-icon reveal"><i class="fa-solid fa-rocket"></i></div>
-            <h2 class="reveal d1">Vamos transformar sua ideia em <em>algo incrível?</em></h2>
-            <p class="reveal d2">Entre em contato conosco e solicite um orçamento personalizado para o seu projeto.
-                Atendimento rápido e sem compromisso.</p>
-            <div class="reveal d3">
-                <a href="#" class="btn btn-whats js-whats" data-msg="Olá! Gostaria de solicitar um orçamento.">
-                    <i class="fa-brands fa-whatsapp"></i> Solicitar orçamento pelo WhatsApp
-                </a>
-            </div>
+    <!-- ============ CONTATO ============ -->
+    <section class="section section--sand" id="contato">
+      <div class="container contact__grid">
+        <div class="reveal-left">
+          <span class="eyebrow">Contato</span>
+          <h2 class="title">Seu próximo projeto <em>começa aqui.</em></h2>
+          <p class="lead">Escolha o canal que preferir — respondemos rápido.</p>
+
+          <div class="contact-list">
+            <a href="#" class="contact-item" data-wa>
+              <span class="contact-item__ico"><i class="fa-brands fa-whatsapp"></i></span>
+              <span><small>WhatsApp</small><strong>+55 (11) 99999-9999</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://instagram.com/aurum.studio" target="_blank" rel="noopener" class="contact-item">
+              <span class="contact-item__ico"><i class="fa-brands fa-instagram"></i></span>
+              <span><small>Instagram</small><strong>@aurum.studio</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="mailto:contato@aurumstudio.com.br" class="contact-item">
+              <span class="contact-item__ico"><i class="fa-solid fa-envelope"></i></span>
+              <span><small>E-mail</small><strong>contato@aurumstudio.com.br</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
         </div>
+
+        <div class="contact-card reveal-right">
+          <div class="contact-card__inner">
+            <span class="eyebrow eyebrow--gold">Orçamento</span>
+            <h3>Pronto para dar vida à sua ideia?</h3>
+            <p>Envie uma mensagem e receba uma proposta personalizada.</p>
+            <ul class="quote-list">
+              <li><i class="fa-solid fa-circle-check"></i> Resposta no mesmo dia</li>
+              <li><i class="fa-solid fa-circle-check"></i> Proposta sem compromisso</li>
+              <li><i class="fa-solid fa-circle-check"></i> Atendimento em todo o Brasil</li>
+            </ul>
+            <a href="#" class="btn btn--gold btn--block btn--lg" data-wa>
+              Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
+  </main>
 
-    <!-- ==================== CONTATO ==================== -->
-    <section class="section contact" id="contato">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-tag">Contato</span>
-                <h2 class="section-title">Fale <em>conosco</em></h2>
-                <p class="section-sub">Estamos prontos para atender você. Escolha o canal de sua preferência.</p>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-list reveal-left">
-                    <div class="contact-item">
-                        <i class="fa-brands fa-whatsapp"></i>
-                        <div>
-                            <h4>WhatsApp</h4>
-                            <a href="#" class="js-whats" data-msg="Olá! Gostaria de solicitar um orçamento.">(11)
-                                99999-9999</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-phone"></i>
-                        <div>
-                            <h4>Telefone</h4>
-                            <a href="tel:+5511999999999">(11) 99999-9999</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-envelope"></i>
-                        <div>
-                            <h4>E-mail</h4>
-                            <a href="mailto:contato@aureastudio.com.br">contato@aureastudio.com.br</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-brands fa-instagram"></i>
-                        <div>
-                            <h4>Instagram</h4>
-                            <a href="https://instagram.com" target="_blank" rel="noopener">@aureastudio</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-clock"></i>
-                        <div>
-                            <h4>Horário de Atendimento</h4>
-                            <p>Segunda a sexta: 9h às 18h · Sábado: 9h às 13h</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <div>
-                            <h4>Localização</h4>
-                            <p>São Paulo — SP · Atendimento online para todo o Brasil</p>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form reveal-right" id="contactForm">
-                    <h3>Solicite seu orçamento</h3>
-                    <p>Preencha os campos abaixo e envie sua mensagem diretamente pelo WhatsApp.</p>
-
-                    <div class="form-group">
-                        <label for="fNome">Nome <span>*</span></label>
-                        <input type="text" id="fNome" class="form-control" placeholder="Seu nome completo" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="fWhats">WhatsApp <span>*</span></label>
-                        <input type="tel" id="fWhats" class="form-control" placeholder="(00) 00000-0000" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="fServico">Serviço de interesse <span>*</span></label>
-                        <select id="fServico" class="form-control" required>
-                            <option value="" disabled selected>Selecione um serviço</option>
-                            <option>Videomaker</option>
-                            <option>Social Media</option>
-                            <option>Design Gráfico</option>
-                            <option>Convites Personalizados</option>
-                            <option>Portfólios</option>
-                            <option>Flyers e Banners</option>
-                            <option>Identidade Visual</option>
-                            <option>Edição de Vídeos</option>
-                            <option>Criação de Conteúdo</option>
-                            <option>Outro serviço</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="fMsg">Mensagem</label>
-                        <textarea id="fMsg" class="form-control"
-                            placeholder="Conte um pouco sobre seu projeto..."></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-whats">
-                        <i class="fa-brands fa-whatsapp"></i> Enviar mensagem pelo WhatsApp
-                    </button>
-                </form>
-            </div>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a href="#inicio" class="logo" aria-label="AURUM">
+            <span class="logo__mark">A</span>
+            <span>
+              <span class="logo__name">AURUM</span>
+              <span class="logo__tag">Studio Criativo</span>
+            </span>
+          </a>
+          <p>Criatividade, design e estratégia para destacar marcas, profissionais e projetos.</p>
+          <div class="footer__social">
+            <a href="#" data-wa aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://instagram.com/aurum.studio" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:contato@aurumstudio.com.br" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+          </div>
         </div>
-    </section>
 
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-about">
-                    <a href="#inicio" class="logo">
-                        <span class="logo-mark"><i class="fa-solid fa-crown"></i></span>
-                        <span class="logo-text">Aurea Studio<span>Marketing & Design</span></span>
-                    </a>
-                    <p>Agência de marketing digital e design criativo. Transformamos ideias em conteúdo que gera impacto
-                        e resultados para sua marca.</p>
-                    <div class="socials">
-                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
-                                class="fa-brands fa-instagram"></i></a>
-                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
-                                class="fa-brands fa-facebook-f"></i></a>
-                        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i
-                                class="fa-brands fa-tiktok"></i></a>
-                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i
-                                class="fa-brands fa-youtube"></i></a>
-                    </div>
-                </div>
-
-                <div>
-                    <h4>Links Rápidos</h4>
-                    <ul class="footer-links">
-                        <li><a href="#inicio"><i class="fa-solid fa-chevron-right"></i> Início</a></li>
-                        <li><a href="#sobre"><i class="fa-solid fa-chevron-right"></i> Sobre</a></li>
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Serviços</a></li>
-                        <li><a href="#portfolio"><i class="fa-solid fa-chevron-right"></i> Portfólio</a></li>
-                        <li><a href="#faq"><i class="fa-solid fa-chevron-right"></i> FAQ</a></li>
-                        <li><a href="#contato"><i class="fa-solid fa-chevron-right"></i> Contato</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4>Serviços</h4>
-                    <ul class="footer-links">
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Videomaker</a></li>
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Social Media</a></li>
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Design Gráfico</a></li>
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Convites Personalizados</a>
-                        </li>
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Identidade Visual</a></li>
-                        <li><a href="#servicos"><i class="fa-solid fa-chevron-right"></i> Flyers e Banners</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4>Contato</h4>
-                    <ul class="footer-contact">
-                        <li><i class="fa-brands fa-whatsapp"></i> (11) 99999-9999</li>
-                        <li><i class="fa-solid fa-envelope"></i> contato@aureastudio.com.br</li>
-                        <li><i class="fa-brands fa-instagram"></i> @aureastudio</li>
-                        <li><i class="fa-solid fa-clock"></i> Seg a sex: 9h às 18h<br>Sábado: 9h às 13h</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2026 <a href="#inicio">Aurea Studio</a>. Todos os direitos reservados.</p>
-                <p>Feito com <i class="fa-solid fa-heart" style="color:var(--gold)"></i> e muita criatividade.</p>
-            </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
         </div>
-    </footer>
 
-    <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
-    <a href="#" class="whats-float js-whats" data-msg="Olá! Gostaria de solicitar um orçamento."
-        aria-label="Falar no WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-        <span class="tooltip">Fale conosco no WhatsApp</span>
-    </a>
-    <script src="script.js"></script>
+        <div>
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Convites</a></li>
+            <li><a href="#servicos">Portfólios</a></li>
+            <li><a href="#servicos">Flyers</a></li>
+            <li><a href="#servicos">Video Maker</a></li>
+            <li><a href="#servicos">Social Media</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="#" data-wa>+55 (11) 99999-9999</a></li>
+            <li><a href="https://instagram.com/aurum.studio" target="_blank" rel="noopener">@aurum.studio</a></li>
+            <li><a href="mailto:contato@aurumstudio.com.br">contato@aurumstudio.com.br</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> AURUM Studio Criativo. Todos os direitos reservados.</span>
+        <span>Feito com <i class="fa-solid fa-heart"></i> e muito design.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLUTUANTE ============ -->
+  <a href="#" class="wa-float" data-wa aria-label="Falar no WhatsApp">
+    <span class="wa-float__tip">Fale conosco</span>
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
